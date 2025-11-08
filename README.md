@@ -7,7 +7,7 @@ A responsive React web page to spread **Cancer Awareness & Support**, featuring 
 - **Landing Hero Section** with awareness message and banner
 - **Live Motivational Quotes** fetched from API
 - **Responsive Contact Form** (Frontend only)
-- Fully **mobile-friendly UI**
+- Fully **Responsive UI**
 - Built using **React + Vite**
 
 
@@ -15,10 +15,9 @@ A responsive React web page to spread **Cancer Awareness & Support**, featuring 
 
 ## 🚀 Live Demo
 
-*(Add your deployed link here after hosting, e.g. Vercel/Netlify)*
 
 ```
-https://your-deployed-url.com
+https://cancer-awareness-support.onrender.com
 ```
 
 ---
@@ -36,10 +35,7 @@ https://your-deployed-url.com
 
 ```sh
 # Clone the repository
-git clone https://github.com/yourusername/cancer-awareness-support.git
-
-# Go to project directory
-cd cancer-awareness-support
+git clone https://github.com/SudipMandal732122/cancer-awareness-support.git
 
 # Install dependencies
 npm install
